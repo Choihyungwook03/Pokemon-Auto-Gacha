@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 360,
-  "updatedAt": "2026-11-29T02:25:43.164Z",
+  "totalPulls": 361,
+  "updatedAt": "2026-11-29T10:48:53.321Z",
   "lastPull": {
-    "id": 350,
-    "name": "milotic",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/350.png",
+    "id": 45,
+    "name": "vileplume",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/45.png",
     "types": [
-      "water"
+      "grass",
+      "poison"
     ],
-    "totalStats": 540,
-    "grade": "SR",
-    "pulledAt": "2026-11-29T02:25:43.164Z"
+    "totalStats": 490,
+    "grade": "R",
+    "pulledAt": "2026-11-29T10:48:53.321Z"
   },
   "pulls": [
+    {
+      "id": 45,
+      "name": "vileplume",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/45.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-11-29T10:48:53.321Z"
+    },
     {
       "id": 350,
       "name": "milotic",
@@ -118,18 +131,6 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-11-26T14:17:00.579Z"
-    },
-    {
-      "id": 697,
-      "name": "tyrantrum",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/697.png",
-      "types": [
-        "rock",
-        "dragon"
-      ],
-      "totalStats": 521,
-      "grade": "SR",
-      "pulledAt": "2026-11-26T04:29:23.980Z"
     }
   ],
   "pokemon": {
@@ -300,10 +301,10 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-10-25T01:44:01.808Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-25T01:44:01.808Z",
-      "lastPulledAt": "2026-10-25T01:44:01.808Z"
+      "lastPulledAt": "2026-11-29T10:48:53.321Z"
     },
     "46": {
       "id": 46,
