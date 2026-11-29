@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 359,
-  "updatedAt": "2026-11-28T21:25:02.012Z",
+  "totalPulls": 360,
+  "updatedAt": "2026-11-29T02:25:43.164Z",
   "lastPull": {
-    "id": 2,
-    "name": "ivysaur",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png",
+    "id": 350,
+    "name": "milotic",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/350.png",
     "types": [
-      "grass",
-      "poison"
+      "water"
     ],
-    "totalStats": 405,
-    "grade": "R",
-    "pulledAt": "2026-11-28T21:25:02.012Z"
+    "totalStats": 540,
+    "grade": "SR",
+    "pulledAt": "2026-11-29T02:25:43.164Z"
   },
   "pulls": [
+    {
+      "id": 350,
+      "name": "milotic",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/350.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 540,
+      "grade": "SR",
+      "pulledAt": "2026-11-29T02:25:43.164Z"
+    },
     {
       "id": 2,
       "name": "ivysaur",
@@ -120,17 +130,6 @@
       "totalStats": 521,
       "grade": "SR",
       "pulledAt": "2026-11-26T04:29:23.980Z"
-    },
-    {
-      "id": 288,
-      "name": "vigoroth",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/288.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 440,
-      "grade": "R",
-      "pulledAt": "2026-11-25T22:41:11.597Z"
     }
   ],
   "pokemon": {
@@ -1689,6 +1688,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-14T19:21:55.216Z",
       "lastPulledAt": "2026-11-14T19:21:55.216Z"
+    },
+    "350": {
+      "id": 350,
+      "name": "milotic",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/350.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 540,
+      "grade": "SR",
+      "pulledAt": "2026-11-29T02:25:43.164Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-29T02:25:43.164Z",
+      "lastPulledAt": "2026-11-29T02:25:43.164Z"
     },
     "353": {
       "id": 353,
