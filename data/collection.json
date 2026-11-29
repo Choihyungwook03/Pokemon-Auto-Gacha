@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 361,
-  "updatedAt": "2026-11-29T10:48:53.321Z",
+  "totalPulls": 362,
+  "updatedAt": "2026-11-29T18:55:06.133Z",
   "lastPull": {
-    "id": 45,
-    "name": "vileplume",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/45.png",
+    "id": 12,
+    "name": "butterfree",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
     "types": [
-      "grass",
-      "poison"
+      "bug",
+      "flying"
     ],
-    "totalStats": 490,
-    "grade": "R",
-    "pulledAt": "2026-11-29T10:48:53.321Z"
+    "totalStats": 395,
+    "grade": "N",
+    "pulledAt": "2026-11-29T18:55:06.133Z"
   },
   "pulls": [
+    {
+      "id": 12,
+      "name": "butterfree",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "totalStats": 395,
+      "grade": "N",
+      "pulledAt": "2026-11-29T18:55:06.133Z"
+    },
     {
       "id": 45,
       "name": "vileplume",
@@ -119,18 +131,6 @@
       "totalStats": 309,
       "grade": "N",
       "pulledAt": "2026-11-26T23:04:45.584Z"
-    },
-    {
-      "id": 222,
-      "name": "corsola",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/222.png",
-      "types": [
-        "water",
-        "rock"
-      ],
-      "totalStats": 410,
-      "grade": "R",
-      "pulledAt": "2026-11-26T14:17:00.579Z"
     }
   ],
   "pokemon": {
@@ -180,6 +180,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-22T22:29:57.522Z",
       "lastPulledAt": "2026-11-25T13:30:08.641Z"
+    },
+    "12": {
+      "id": 12,
+      "name": "butterfree",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "totalStats": 395,
+      "grade": "N",
+      "pulledAt": "2026-11-29T18:55:06.133Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-29T18:55:06.133Z",
+      "lastPulledAt": "2026-11-29T18:55:06.133Z"
     },
     "15": {
       "id": 15,
