@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 365,
-  "updatedAt": "2026-11-30T22:56:54.124Z",
+  "totalPulls": 366,
+  "updatedAt": "2026-12-01T11:33:19.328Z",
   "lastPull": {
-    "id": 875,
-    "name": "eiscue-ice",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/875.png",
+    "id": 677,
+    "name": "espurr",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/677.png",
     "types": [
-      "ice"
+      "psychic"
     ],
-    "totalStats": 470,
-    "grade": "R",
-    "pulledAt": "2026-11-30T22:56:54.124Z"
+    "totalStats": 355,
+    "grade": "N",
+    "pulledAt": "2026-12-01T11:33:19.328Z"
   },
   "pulls": [
+    {
+      "id": 677,
+      "name": "espurr",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/677.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 355,
+      "grade": "N",
+      "pulledAt": "2026-12-01T11:33:19.328Z"
+    },
     {
       "id": 875,
       "name": "eiscue-ice",
@@ -117,18 +128,6 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-11-28T04:40:19.916Z"
-    },
-    {
-      "id": 903,
-      "name": "sneasler",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/903.png",
-      "types": [
-        "fighting",
-        "poison"
-      ],
-      "totalStats": 510,
-      "grade": "SR",
-      "pulledAt": "2026-11-27T23:00:09.082Z"
     }
   ],
   "pokemon": {
@@ -3277,6 +3276,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-21T01:53:00.161Z",
       "lastPulledAt": "2026-10-21T01:53:00.161Z"
+    },
+    "677": {
+      "id": 677,
+      "name": "espurr",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/677.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 355,
+      "grade": "N",
+      "pulledAt": "2026-12-01T11:33:19.328Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-01T11:33:19.328Z",
+      "lastPulledAt": "2026-12-01T11:33:19.328Z"
     },
     "679": {
       "id": 679,
