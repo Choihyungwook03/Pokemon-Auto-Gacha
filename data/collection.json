@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 373,
-  "updatedAt": "2026-12-05T13:43:42.372Z",
+  "totalPulls": 374,
+  "updatedAt": "2026-12-05T21:33:09.773Z",
   "lastPull": {
-    "id": 233,
-    "name": "porygon2",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/233.png",
+    "id": 316,
+    "name": "gulpin",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/316.png",
     "types": [
-      "normal"
+      "poison"
     ],
-    "totalStats": 515,
-    "grade": "SR",
-    "pulledAt": "2026-12-05T13:43:42.372Z"
+    "totalStats": 302,
+    "grade": "N",
+    "pulledAt": "2026-12-05T21:33:09.773Z"
   },
   "pulls": [
+    {
+      "id": 316,
+      "name": "gulpin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/316.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 302,
+      "grade": "N",
+      "pulledAt": "2026-12-05T21:33:09.773Z"
+    },
     {
       "id": 233,
       "name": "porygon2",
@@ -115,17 +126,6 @@
       "totalStats": 470,
       "grade": "R",
       "pulledAt": "2026-11-30T22:56:54.124Z"
-    },
-    {
-      "id": 328,
-      "name": "trapinch",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/328.png",
-      "types": [
-        "ground"
-      ],
-      "totalStats": 290,
-      "grade": "N",
-      "pulledAt": "2026-11-30T09:47:30.828Z"
     }
   ],
   "pokemon": {
@@ -1652,6 +1652,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T10:19:39.543Z",
       "lastPulledAt": "2026-09-26T10:19:39.543Z"
+    },
+    "316": {
+      "id": 316,
+      "name": "gulpin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/316.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 302,
+      "grade": "N",
+      "pulledAt": "2026-12-05T21:33:09.773Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-05T21:33:09.773Z",
+      "lastPulledAt": "2026-12-05T21:33:09.773Z"
     },
     "317": {
       "id": 317,
