@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 371,
-  "updatedAt": "2026-12-04T23:25:31.986Z",
+  "totalPulls": 372,
+  "updatedAt": "2026-12-05T04:36:38.811Z",
   "lastPull": {
-    "id": 537,
-    "name": "seismitoad",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/537.png",
+    "id": 960,
+    "name": "wiglett",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/960.png",
     "types": [
-      "water",
-      "ground"
+      "water"
     ],
-    "totalStats": 509,
-    "grade": "SR",
-    "pulledAt": "2026-12-04T23:25:31.986Z"
+    "totalStats": 245,
+    "grade": "N",
+    "pulledAt": "2026-12-05T04:36:38.811Z"
   },
   "pulls": [
+    {
+      "id": 960,
+      "name": "wiglett",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/960.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 245,
+      "grade": "N",
+      "pulledAt": "2026-12-05T04:36:38.811Z"
+    },
     {
       "id": 537,
       "name": "seismitoad",
@@ -117,18 +127,6 @@
       "totalStats": 335,
       "grade": "N",
       "pulledAt": "2026-11-30T01:04:24.557Z"
-    },
-    {
-      "id": 12,
-      "name": "butterfree",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
-      "types": [
-        "bug",
-        "flying"
-      ],
-      "totalStats": 395,
-      "grade": "N",
-      "pulledAt": "2026-11-29T18:55:06.133Z"
     }
   ],
   "pokemon": {
@@ -4775,6 +4773,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-07T23:24:25.672Z",
       "lastPulledAt": "2026-11-18T09:08:23.506Z"
+    },
+    "960": {
+      "id": 960,
+      "name": "wiglett",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/960.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 245,
+      "grade": "N",
+      "pulledAt": "2026-12-05T04:36:38.811Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-05T04:36:38.811Z",
+      "lastPulledAt": "2026-12-05T04:36:38.811Z"
     },
     "963": {
       "id": 963,
