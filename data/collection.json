@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 374,
-  "updatedAt": "2026-12-05T21:33:09.773Z",
+  "totalPulls": 375,
+  "updatedAt": "2026-12-06T02:42:24.055Z",
   "lastPull": {
-    "id": 316,
-    "name": "gulpin",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/316.png",
+    "id": 731,
+    "name": "pikipek",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/731.png",
     "types": [
-      "poison"
+      "normal",
+      "flying"
     ],
-    "totalStats": 302,
+    "totalStats": 265,
     "grade": "N",
-    "pulledAt": "2026-12-05T21:33:09.773Z"
+    "pulledAt": "2026-12-06T02:42:24.055Z"
   },
   "pulls": [
+    {
+      "id": 731,
+      "name": "pikipek",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/731.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 265,
+      "grade": "N",
+      "pulledAt": "2026-12-06T02:42:24.055Z"
+    },
     {
       "id": 316,
       "name": "gulpin",
@@ -115,17 +128,6 @@
       "totalStats": 355,
       "grade": "N",
       "pulledAt": "2026-12-01T11:33:19.328Z"
-    },
-    {
-      "id": 875,
-      "name": "eiscue-ice",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/875.png",
-      "types": [
-        "ice"
-      ],
-      "totalStats": 470,
-      "grade": "R",
-      "pulledAt": "2026-11-30T22:56:54.124Z"
     }
   ],
   "pokemon": {
@@ -3600,10 +3602,10 @@
       "totalStats": 265,
       "grade": "N",
       "pulledAt": "2026-11-06T18:19:16.078Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-06T18:19:16.078Z",
-      "lastPulledAt": "2026-11-06T18:19:16.078Z"
+      "lastPulledAt": "2026-12-06T02:42:24.055Z"
     },
     "736": {
       "id": 736,
