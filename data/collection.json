@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 375,
-  "updatedAt": "2026-12-06T02:42:24.055Z",
+  "totalPulls": 376,
+  "updatedAt": "2026-12-06T10:56:38.552Z",
   "lastPull": {
-    "id": 731,
-    "name": "pikipek",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/731.png",
+    "id": 975,
+    "name": "cetitan",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/975.png",
     "types": [
-      "normal",
-      "flying"
+      "ice"
     ],
-    "totalStats": 265,
-    "grade": "N",
-    "pulledAt": "2026-12-06T02:42:24.055Z"
+    "totalStats": 521,
+    "grade": "SR",
+    "pulledAt": "2026-12-06T10:56:38.552Z"
   },
   "pulls": [
+    {
+      "id": 975,
+      "name": "cetitan",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/975.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 521,
+      "grade": "SR",
+      "pulledAt": "2026-12-06T10:56:38.552Z"
+    },
     {
       "id": 731,
       "name": "pikipek",
@@ -117,17 +127,6 @@
       "totalStats": 464,
       "grade": "R",
       "pulledAt": "2026-12-02T09:23:39.046Z"
-    },
-    {
-      "id": 677,
-      "name": "espurr",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/677.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 355,
-      "grade": "N",
-      "pulledAt": "2026-12-01T11:33:19.328Z"
     }
   ],
   "pokemon": {
@@ -4877,10 +4876,10 @@
       "totalStats": 521,
       "grade": "SR",
       "pulledAt": "2026-11-16T01:19:03.438Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-16T01:19:03.438Z",
-      "lastPulledAt": "2026-11-16T01:19:03.438Z"
+      "lastPulledAt": "2026-12-06T10:56:38.552Z"
     },
     "977": {
       "id": 977,
