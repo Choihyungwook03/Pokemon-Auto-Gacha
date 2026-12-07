@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 379,
-  "updatedAt": "2026-12-07T09:46:53.678Z",
+  "totalPulls": 380,
+  "updatedAt": "2026-12-07T23:23:12.430Z",
   "lastPull": {
-    "id": 247,
-    "name": "pupitar",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/247.png",
+    "id": 774,
+    "name": "minior-red-meteor",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/774.png",
     "types": [
       "rock",
-      "ground"
+      "flying"
     ],
-    "totalStats": 410,
+    "totalStats": 440,
     "grade": "R",
-    "pulledAt": "2026-12-07T09:46:53.678Z"
+    "pulledAt": "2026-12-07T23:23:12.430Z"
   },
   "pulls": [
+    {
+      "id": 774,
+      "name": "minior-red-meteor",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/774.png",
+      "types": [
+        "rock",
+        "flying"
+      ],
+      "totalStats": 440,
+      "grade": "R",
+      "pulledAt": "2026-12-07T23:23:12.430Z"
+    },
     {
       "id": 247,
       "name": "pupitar",
@@ -118,17 +130,6 @@
       "totalStats": 509,
       "grade": "SR",
       "pulledAt": "2026-12-04T23:25:31.986Z"
-    },
-    {
-      "id": 35,
-      "name": "clefairy",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png",
-      "types": [
-        "fairy"
-      ],
-      "totalStats": 323,
-      "grade": "N",
-      "pulledAt": "2026-12-04T16:20:20.550Z"
     }
   ],
   "pokemon": {
@@ -3882,10 +3883,10 @@
       "totalStats": 440,
       "grade": "R",
       "pulledAt": "2026-10-05T08:17:40.561Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-05T08:17:40.561Z",
-      "lastPulledAt": "2026-10-05T08:17:40.561Z"
+      "lastPulledAt": "2026-12-07T23:23:12.430Z"
     },
     "777": {
       "id": 777,
