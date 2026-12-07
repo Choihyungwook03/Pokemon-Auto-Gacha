@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 377,
-  "updatedAt": "2026-12-06T19:04:14.459Z",
+  "totalPulls": 378,
+  "updatedAt": "2026-12-07T01:08:36.222Z",
   "lastPull": {
-    "id": 207,
-    "name": "gligar",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/207.png",
+    "id": 680,
+    "name": "doublade",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/680.png",
     "types": [
-      "ground",
-      "flying"
+      "steel",
+      "ghost"
     ],
-    "totalStats": 430,
+    "totalStats": 448,
     "grade": "R",
-    "pulledAt": "2026-12-06T19:04:14.459Z"
+    "pulledAt": "2026-12-07T01:08:36.222Z"
   },
   "pulls": [
+    {
+      "id": 680,
+      "name": "doublade",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/680.png",
+      "types": [
+        "steel",
+        "ghost"
+      ],
+      "totalStats": 448,
+      "grade": "R",
+      "pulledAt": "2026-12-07T01:08:36.222Z"
+    },
     {
       "id": 207,
       "name": "gligar",
@@ -116,18 +128,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-04T07:29:33.621Z"
-    },
-    {
-      "id": 42,
-      "name": "golbat",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/42.png",
-      "types": [
-        "poison",
-        "flying"
-      ],
-      "totalStats": 455,
-      "grade": "R",
-      "pulledAt": "2026-12-03T11:53:57.546Z"
     }
   ],
   "pokemon": {
@@ -3397,10 +3397,10 @@
       "totalStats": 448,
       "grade": "R",
       "pulledAt": "2026-10-28T20:30:03.765Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-28T20:30:03.765Z",
-      "lastPulledAt": "2026-10-28T20:30:03.765Z"
+      "lastPulledAt": "2026-12-07T01:08:36.222Z"
     },
     "687": {
       "id": 687,
