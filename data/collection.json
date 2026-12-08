@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 381,
-  "updatedAt": "2026-12-08T08:25:27.653Z",
+  "totalPulls": 382,
+  "updatedAt": "2026-12-08T20:42:41.941Z",
   "lastPull": {
-    "id": 583,
-    "name": "vanillish",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/583.png",
+    "id": 907,
+    "name": "floragato",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png",
     "types": [
-      "ice"
+      "grass"
     ],
-    "totalStats": 395,
-    "grade": "N",
-    "pulledAt": "2026-12-08T08:25:27.653Z"
+    "totalStats": 410,
+    "grade": "R",
+    "pulledAt": "2026-12-08T20:42:41.941Z"
   },
   "pulls": [
+    {
+      "id": 907,
+      "name": "floragato",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-08T20:42:41.941Z"
+    },
     {
       "id": 583,
       "name": "vanillish",
@@ -117,17 +128,6 @@
       "totalStats": 515,
       "grade": "SR",
       "pulledAt": "2026-12-05T13:43:42.372Z"
-    },
-    {
-      "id": 960,
-      "name": "wiglett",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/960.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 245,
-      "grade": "N",
-      "pulledAt": "2026-12-05T04:36:38.811Z"
     }
   ],
   "pokemon": {
@@ -4551,10 +4551,10 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-10-26T01:49:27.847Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-26T01:49:27.847Z",
-      "lastPulledAt": "2026-10-26T01:49:27.847Z"
+      "lastPulledAt": "2026-12-08T20:42:41.941Z"
     },
     "909": {
       "id": 909,
