@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 380,
-  "updatedAt": "2026-12-07T23:23:12.430Z",
+  "totalPulls": 381,
+  "updatedAt": "2026-12-08T08:25:27.653Z",
   "lastPull": {
-    "id": 774,
-    "name": "minior-red-meteor",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/774.png",
+    "id": 583,
+    "name": "vanillish",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/583.png",
     "types": [
-      "rock",
-      "flying"
+      "ice"
     ],
-    "totalStats": 440,
-    "grade": "R",
-    "pulledAt": "2026-12-07T23:23:12.430Z"
+    "totalStats": 395,
+    "grade": "N",
+    "pulledAt": "2026-12-08T08:25:27.653Z"
   },
   "pulls": [
+    {
+      "id": 583,
+      "name": "vanillish",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/583.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 395,
+      "grade": "N",
+      "pulledAt": "2026-12-08T08:25:27.653Z"
+    },
     {
       "id": 774,
       "name": "minior-red-meteor",
@@ -118,18 +128,6 @@
       "totalStats": 245,
       "grade": "N",
       "pulledAt": "2026-12-05T04:36:38.811Z"
-    },
-    {
-      "id": 537,
-      "name": "seismitoad",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/537.png",
-      "types": [
-        "water",
-        "ground"
-      ],
-      "totalStats": 509,
-      "grade": "SR",
-      "pulledAt": "2026-12-04T23:25:31.986Z"
     }
   ],
   "pokemon": {
@@ -2811,6 +2809,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-19T13:54:13.801Z",
       "lastPulledAt": "2026-10-19T13:54:13.801Z"
+    },
+    "583": {
+      "id": 583,
+      "name": "vanillish",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/583.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 395,
+      "grade": "N",
+      "pulledAt": "2026-12-08T08:25:27.653Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-08T08:25:27.653Z",
+      "lastPulledAt": "2026-12-08T08:25:27.653Z"
     },
     "584": {
       "id": 584,
