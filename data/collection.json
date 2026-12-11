@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 385,
-  "updatedAt": "2026-12-10T08:02:06.038Z",
+  "totalPulls": 386,
+  "updatedAt": "2026-12-11T01:27:37.179Z",
   "lastPull": {
-    "id": 663,
-    "name": "talonflame",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/663.png",
+    "id": 836,
+    "name": "boltund",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/836.png",
     "types": [
-      "fire",
-      "flying"
+      "electric"
     ],
-    "totalStats": 499,
+    "totalStats": 490,
     "grade": "R",
-    "pulledAt": "2026-12-10T08:02:06.038Z"
+    "pulledAt": "2026-12-11T01:27:37.179Z"
   },
   "pulls": [
+    {
+      "id": 836,
+      "name": "boltund",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/836.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-11T01:27:37.179Z"
+    },
     {
       "id": 663,
       "name": "talonflame",
@@ -120,17 +130,6 @@
       "totalStats": 430,
       "grade": "R",
       "pulledAt": "2026-12-06T19:04:14.459Z"
-    },
-    {
-      "id": 975,
-      "name": "cetitan",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/975.png",
-      "types": [
-        "ice"
-      ],
-      "totalStats": 521,
-      "grade": "SR",
-      "pulledAt": "2026-12-06T10:56:38.552Z"
     }
   ],
   "pokemon": {
@@ -4289,10 +4288,10 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-09-23T19:00:53.790Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-23T19:00:53.790Z",
-      "lastPulledAt": "2026-09-23T19:00:53.790Z"
+      "lastPulledAt": "2026-12-11T01:27:37.179Z"
     },
     "839": {
       "id": 839,
