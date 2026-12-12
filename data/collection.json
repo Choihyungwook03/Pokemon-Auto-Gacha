@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 387,
-  "updatedAt": "2026-12-11T16:58:38.062Z",
+  "totalPulls": 388,
+  "updatedAt": "2026-12-12T08:39:34.095Z",
   "lastPull": {
-    "id": 125,
-    "name": "electabuzz",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/125.png",
+    "id": 76,
+    "name": "golem",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
     "types": [
-      "electric"
+      "rock",
+      "ground"
     ],
-    "totalStats": 490,
+    "totalStats": 495,
     "grade": "R",
-    "pulledAt": "2026-12-11T16:58:38.062Z"
+    "pulledAt": "2026-12-12T08:39:34.095Z"
   },
   "pulls": [
+    {
+      "id": 76,
+      "name": "golem",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-12T08:39:34.095Z"
+    },
     {
       "id": 125,
       "name": "electabuzz",
@@ -117,18 +130,6 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-12-07T09:46:53.678Z"
-    },
-    {
-      "id": 680,
-      "name": "doublade",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/680.png",
-      "types": [
-        "steel",
-        "ghost"
-      ],
-      "totalStats": 448,
-      "grade": "R",
-      "pulledAt": "2026-12-07T01:08:36.222Z"
     }
   ],
   "pokemon": {
@@ -565,10 +566,10 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-10-02T13:11:35.371Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-02T13:11:35.371Z",
-      "lastPulledAt": "2026-11-19T23:16:15.051Z"
+      "lastPulledAt": "2026-12-12T08:39:34.095Z"
     },
     "79": {
       "id": 79,
