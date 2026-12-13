@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 388,
-  "updatedAt": "2026-12-12T08:39:34.095Z",
+  "totalPulls": 389,
+  "updatedAt": "2026-12-13T00:33:49.976Z",
   "lastPull": {
-    "id": 76,
-    "name": "golem",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
+    "id": 213,
+    "name": "shuckle",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/213.png",
     "types": [
-      "rock",
-      "ground"
+      "bug",
+      "rock"
     ],
-    "totalStats": 495,
-    "grade": "R",
-    "pulledAt": "2026-12-12T08:39:34.095Z"
+    "totalStats": 505,
+    "grade": "SR",
+    "pulledAt": "2026-12-13T00:33:49.976Z"
   },
   "pulls": [
+    {
+      "id": 213,
+      "name": "shuckle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/213.png",
+      "types": [
+        "bug",
+        "rock"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-13T00:33:49.976Z"
+    },
     {
       "id": 76,
       "name": "golem",
@@ -118,18 +130,6 @@
       "totalStats": 440,
       "grade": "R",
       "pulledAt": "2026-12-07T23:23:12.430Z"
-    },
-    {
-      "id": 247,
-      "name": "pupitar",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/247.png",
-      "types": [
-        "rock",
-        "ground"
-      ],
-      "totalStats": 410,
-      "grade": "R",
-      "pulledAt": "2026-12-07T09:46:53.678Z"
     }
   ],
   "pokemon": {
@@ -1283,6 +1283,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-06T19:04:14.459Z",
       "lastPulledAt": "2026-12-06T19:04:14.459Z"
+    },
+    "213": {
+      "id": 213,
+      "name": "shuckle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/213.png",
+      "types": [
+        "bug",
+        "rock"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-13T00:33:49.976Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-13T00:33:49.976Z",
+      "lastPulledAt": "2026-12-13T00:33:49.976Z"
     },
     "214": {
       "id": 214,
