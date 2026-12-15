@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 392,
-  "updatedAt": "2026-12-14T21:43:32.697Z",
+  "totalPulls": 393,
+  "updatedAt": "2026-12-15T15:46:37.038Z",
   "lastPull": {
-    "id": 685,
-    "name": "slurpuff",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/685.png",
+    "id": 180,
+    "name": "flaaffy",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/180.png",
     "types": [
-      "fairy"
+      "electric"
     ],
-    "totalStats": 480,
-    "grade": "R",
-    "pulledAt": "2026-12-14T21:43:32.697Z"
+    "totalStats": 365,
+    "grade": "N",
+    "pulledAt": "2026-12-15T15:46:37.038Z"
   },
   "pulls": [
+    {
+      "id": 180,
+      "name": "flaaffy",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/180.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 365,
+      "grade": "N",
+      "pulledAt": "2026-12-15T15:46:37.038Z"
+    },
     {
       "id": 685,
       "name": "slurpuff",
@@ -118,18 +129,6 @@
       "totalStats": 670,
       "grade": "SSR",
       "pulledAt": "2026-12-09T18:53:57.334Z"
-    },
-    {
-      "id": 124,
-      "name": "jynx",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/124.png",
-      "types": [
-        "ice",
-        "psychic"
-      ],
-      "totalStats": 455,
-      "grade": "R",
-      "pulledAt": "2026-12-09T05:08:15.615Z"
     }
   ],
   "pokemon": {
@@ -1098,6 +1097,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-11T00:26:58.356Z",
       "lastPulledAt": "2026-10-11T00:26:58.356Z"
+    },
+    "180": {
+      "id": 180,
+      "name": "flaaffy",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/180.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 365,
+      "grade": "N",
+      "pulledAt": "2026-12-15T15:46:37.038Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-15T15:46:37.038Z",
+      "lastPulledAt": "2026-12-15T15:46:37.038Z"
     },
     "187": {
       "id": 187,
