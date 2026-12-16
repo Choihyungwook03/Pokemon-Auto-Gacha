@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 393,
-  "updatedAt": "2026-12-15T15:46:37.038Z",
+  "totalPulls": 394,
+  "updatedAt": "2026-12-16T07:30:22.610Z",
   "lastPull": {
-    "id": 180,
-    "name": "flaaffy",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/180.png",
+    "id": 36,
+    "name": "clefable",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/36.png",
     "types": [
-      "electric"
+      "fairy"
     ],
-    "totalStats": 365,
-    "grade": "N",
-    "pulledAt": "2026-12-15T15:46:37.038Z"
+    "totalStats": 483,
+    "grade": "R",
+    "pulledAt": "2026-12-16T07:30:22.610Z"
   },
   "pulls": [
+    {
+      "id": 36,
+      "name": "clefable",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/36.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 483,
+      "grade": "R",
+      "pulledAt": "2026-12-16T07:30:22.610Z"
+    },
     {
       "id": 180,
       "name": "flaaffy",
@@ -117,18 +128,6 @@
       "totalStats": 499,
       "grade": "R",
       "pulledAt": "2026-12-10T08:02:06.038Z"
-    },
-    {
-      "id": 1008,
-      "name": "miraidon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1008.png",
-      "types": [
-        "electric",
-        "dragon"
-      ],
-      "totalStats": 670,
-      "grade": "SSR",
-      "pulledAt": "2026-12-09T18:53:57.334Z"
     }
   ],
   "pokemon": {
@@ -298,10 +297,10 @@
       "totalStats": 483,
       "grade": "R",
       "pulledAt": "2026-11-21T16:35:26.942Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-21T16:35:26.942Z",
-      "lastPulledAt": "2026-11-21T16:35:26.942Z"
+      "lastPulledAt": "2026-12-16T07:30:22.610Z"
     },
     "42": {
       "id": 42,
