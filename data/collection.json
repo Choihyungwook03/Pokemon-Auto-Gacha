@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 394,
-  "updatedAt": "2026-12-16T07:30:22.610Z",
+  "totalPulls": 395,
+  "updatedAt": "2026-12-16T18:20:34.158Z",
   "lastPull": {
-    "id": 36,
-    "name": "clefable",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/36.png",
+    "id": 776,
+    "name": "turtonator",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png",
     "types": [
-      "fairy"
+      "fire",
+      "dragon"
     ],
-    "totalStats": 483,
+    "totalStats": 485,
     "grade": "R",
-    "pulledAt": "2026-12-16T07:30:22.610Z"
+    "pulledAt": "2026-12-16T18:20:34.158Z"
   },
   "pulls": [
+    {
+      "id": 776,
+      "name": "turtonator",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png",
+      "types": [
+        "fire",
+        "dragon"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-16T18:20:34.158Z"
+    },
     {
       "id": 36,
       "name": "clefable",
@@ -116,18 +129,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-11T01:27:37.179Z"
-    },
-    {
-      "id": 663,
-      "name": "talonflame",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/663.png",
-      "types": [
-        "fire",
-        "flying"
-      ],
-      "totalStats": 499,
-      "grade": "R",
-      "pulledAt": "2026-12-10T08:02:06.038Z"
     }
   ],
   "pokemon": {
@@ -3993,6 +3994,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-05T08:17:40.561Z",
       "lastPulledAt": "2026-12-07T23:23:12.430Z"
+    },
+    "776": {
+      "id": 776,
+      "name": "turtonator",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png",
+      "types": [
+        "fire",
+        "dragon"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-16T18:20:34.158Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-16T18:20:34.158Z",
+      "lastPulledAt": "2026-12-16T18:20:34.158Z"
     },
     "777": {
       "id": 777,
