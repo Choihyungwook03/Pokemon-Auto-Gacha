@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 399,
-  "updatedAt": "2026-12-17T18:37:52.701Z",
+  "totalPulls": 400,
+  "updatedAt": "2026-12-17T22:28:26.544Z",
   "lastPull": {
-    "id": 161,
-    "name": "sentret",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/161.png",
+    "id": 208,
+    "name": "steelix",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/208.png",
     "types": [
-      "normal"
+      "steel",
+      "ground"
     ],
-    "totalStats": 215,
-    "grade": "N",
-    "pulledAt": "2026-12-17T18:37:52.701Z"
+    "totalStats": 510,
+    "grade": "SR",
+    "pulledAt": "2026-12-17T22:28:26.544Z"
   },
   "pulls": [
+    {
+      "id": 208,
+      "name": "steelix",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/208.png",
+      "types": [
+        "steel",
+        "ground"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-17T22:28:26.544Z"
+    },
     {
       "id": 161,
       "name": "sentret",
@@ -117,18 +130,6 @@
       "totalStats": 285,
       "grade": "N",
       "pulledAt": "2026-12-14T04:40:22.034Z"
-    },
-    {
-      "id": 970,
-      "name": "glimmora",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/970.png",
-      "types": [
-        "rock",
-        "poison"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-12-13T13:50:09.679Z"
     }
   ],
   "pokemon": {
@@ -1328,6 +1329,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-06T19:04:14.459Z",
       "lastPulledAt": "2026-12-06T19:04:14.459Z"
+    },
+    "208": {
+      "id": 208,
+      "name": "steelix",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/208.png",
+      "types": [
+        "steel",
+        "ground"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-17T22:28:26.544Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T22:28:26.544Z",
+      "lastPulledAt": "2026-12-17T22:28:26.544Z"
     },
     "213": {
       "id": 213,
