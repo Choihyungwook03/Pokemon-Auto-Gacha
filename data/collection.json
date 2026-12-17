@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 395,
-  "updatedAt": "2026-12-16T18:20:34.158Z",
+  "totalPulls": 396,
+  "updatedAt": "2026-12-17T00:28:36.911Z",
   "lastPull": {
-    "id": 776,
-    "name": "turtonator",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png",
+    "id": 225,
+    "name": "delibird",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/225.png",
     "types": [
-      "fire",
-      "dragon"
+      "ice",
+      "flying"
     ],
-    "totalStats": 485,
-    "grade": "R",
-    "pulledAt": "2026-12-16T18:20:34.158Z"
+    "totalStats": 330,
+    "grade": "N",
+    "pulledAt": "2026-12-17T00:28:36.911Z"
   },
   "pulls": [
+    {
+      "id": 225,
+      "name": "delibird",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/225.png",
+      "types": [
+        "ice",
+        "flying"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2026-12-17T00:28:36.911Z"
+    },
     {
       "id": 776,
       "name": "turtonator",
@@ -118,17 +130,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-11T16:58:38.062Z"
-    },
-    {
-      "id": 836,
-      "name": "boltund",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/836.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-12-11T01:27:37.179Z"
     }
   ],
   "pokemon": {
@@ -1360,6 +1361,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-26T14:17:00.579Z",
       "lastPulledAt": "2026-11-26T14:17:00.579Z"
+    },
+    "225": {
+      "id": 225,
+      "name": "delibird",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/225.png",
+      "types": [
+        "ice",
+        "flying"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2026-12-17T00:28:36.911Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T00:28:36.911Z",
+      "lastPulledAt": "2026-12-17T00:28:36.911Z"
     },
     "226": {
       "id": 226,
