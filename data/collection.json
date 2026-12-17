@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 397,
-  "updatedAt": "2026-12-17T06:26:19.714Z",
+  "totalPulls": 398,
+  "updatedAt": "2026-12-17T13:38:11.350Z",
   "lastPull": {
-    "id": 130,
-    "name": "gyarados",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/130.png",
+    "id": 257,
+    "name": "blaziken",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/257.png",
     "types": [
-      "water",
-      "flying"
+      "fire",
+      "fighting"
     ],
-    "totalStats": 540,
+    "totalStats": 530,
     "grade": "SR",
-    "pulledAt": "2026-12-17T06:26:19.714Z"
+    "pulledAt": "2026-12-17T13:38:11.350Z"
   },
   "pulls": [
+    {
+      "id": 257,
+      "name": "blaziken",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/257.png",
+      "types": [
+        "fire",
+        "fighting"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-17T13:38:11.350Z"
+    },
     {
       "id": 130,
       "name": "gyarados",
@@ -119,18 +131,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-12-13T00:33:49.976Z"
-    },
-    {
-      "id": 76,
-      "name": "golem",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
-      "types": [
-        "rock",
-        "ground"
-      ],
-      "totalStats": 495,
-      "grade": "R",
-      "pulledAt": "2026-12-12T08:39:34.095Z"
     }
   ],
   "pokemon": {
@@ -1608,10 +1608,10 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-09-23T10:14:14.157Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-23T10:14:14.157Z",
-      "lastPulledAt": "2026-09-23T10:14:14.157Z"
+      "lastPulledAt": "2026-12-17T13:38:11.350Z"
     },
     "259": {
       "id": 259,
