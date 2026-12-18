@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 404,
-  "updatedAt": "2026-12-18T18:43:04.044Z",
+  "totalPulls": 405,
+  "updatedAt": "2026-12-18T22:28:50.381Z",
   "lastPull": {
-    "id": 760,
-    "name": "bewear",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/760.png",
+    "id": 318,
+    "name": "carvanha",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/318.png",
     "types": [
-      "normal",
-      "fighting"
+      "water",
+      "dark"
     ],
-    "totalStats": 500,
-    "grade": "SR",
-    "pulledAt": "2026-12-18T18:43:04.044Z"
+    "totalStats": 305,
+    "grade": "N",
+    "pulledAt": "2026-12-18T22:28:50.381Z"
   },
   "pulls": [
+    {
+      "id": 318,
+      "name": "carvanha",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/318.png",
+      "types": [
+        "water",
+        "dark"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-18T22:28:50.381Z"
+    },
     {
       "id": 760,
       "name": "bewear",
@@ -118,18 +130,6 @@
       "totalStats": 330,
       "grade": "N",
       "pulledAt": "2026-12-17T00:28:36.911Z"
-    },
-    {
-      "id": 776,
-      "name": "turtonator",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png",
-      "types": [
-        "fire",
-        "dragon"
-      ],
-      "totalStats": 485,
-      "grade": "R",
-      "pulledAt": "2026-12-16T18:20:34.158Z"
     }
   ],
   "pokemon": {
@@ -1858,6 +1858,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-17T00:08:45.651Z",
       "lastPulledAt": "2026-10-17T00:08:45.651Z"
+    },
+    "318": {
+      "id": 318,
+      "name": "carvanha",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/318.png",
+      "types": [
+        "water",
+        "dark"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-18T22:28:50.381Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T22:28:50.381Z",
+      "lastPulledAt": "2026-12-18T22:28:50.381Z"
     },
     "328": {
       "id": 328,
