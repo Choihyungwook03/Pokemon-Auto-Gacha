@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 402,
-  "updatedAt": "2026-12-18T07:13:17.164Z",
+  "totalPulls": 403,
+  "updatedAt": "2026-12-18T13:58:34.359Z",
   "lastPull": {
-    "id": 405,
-    "name": "luxray",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/405.png",
+    "id": 258,
+    "name": "mudkip",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/258.png",
     "types": [
-      "electric"
+      "water"
     ],
-    "totalStats": 523,
-    "grade": "SR",
-    "pulledAt": "2026-12-18T07:13:17.164Z"
+    "totalStats": 310,
+    "grade": "N",
+    "pulledAt": "2026-12-18T13:58:34.359Z"
   },
   "pulls": [
+    {
+      "id": 258,
+      "name": "mudkip",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/258.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-12-18T13:58:34.359Z"
+    },
     {
       "id": 405,
       "name": "luxray",
@@ -117,17 +128,6 @@
       "totalStats": 483,
       "grade": "R",
       "pulledAt": "2026-12-16T07:30:22.610Z"
-    },
-    {
-      "id": 180,
-      "name": "flaaffy",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/180.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 365,
-      "grade": "N",
-      "pulledAt": "2026-12-15T15:46:37.038Z"
     }
   ],
   "pokemon": {
@@ -1640,6 +1640,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-23T10:14:14.157Z",
       "lastPulledAt": "2026-12-17T13:38:11.350Z"
+    },
+    "258": {
+      "id": 258,
+      "name": "mudkip",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/258.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-12-18T13:58:34.359Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T13:58:34.359Z",
+      "lastPulledAt": "2026-12-18T13:58:34.359Z"
     },
     "259": {
       "id": 259,
