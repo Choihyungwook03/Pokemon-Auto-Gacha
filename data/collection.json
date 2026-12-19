@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 405,
-  "updatedAt": "2026-12-18T22:28:50.381Z",
+  "totalPulls": 406,
+  "updatedAt": "2026-12-19T01:32:45.027Z",
   "lastPull": {
-    "id": 318,
-    "name": "carvanha",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/318.png",
+    "id": 346,
+    "name": "cradily",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/346.png",
     "types": [
-      "water",
-      "dark"
+      "rock",
+      "grass"
     ],
-    "totalStats": 305,
-    "grade": "N",
-    "pulledAt": "2026-12-18T22:28:50.381Z"
+    "totalStats": 495,
+    "grade": "R",
+    "pulledAt": "2026-12-19T01:32:45.027Z"
   },
   "pulls": [
+    {
+      "id": 346,
+      "name": "cradily",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/346.png",
+      "types": [
+        "rock",
+        "grass"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-19T01:32:45.027Z"
+    },
     {
       "id": 318,
       "name": "carvanha",
@@ -118,18 +130,6 @@
       "totalStats": 540,
       "grade": "SR",
       "pulledAt": "2026-12-17T06:26:19.714Z"
-    },
-    {
-      "id": 225,
-      "name": "delibird",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/225.png",
-      "types": [
-        "ice",
-        "flying"
-      ],
-      "totalStats": 330,
-      "grade": "N",
-      "pulledAt": "2026-12-17T00:28:36.911Z"
     }
   ],
   "pokemon": {
@@ -1937,6 +1937,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-14T19:21:55.216Z",
       "lastPulledAt": "2026-11-14T19:21:55.216Z"
+    },
+    "346": {
+      "id": 346,
+      "name": "cradily",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/346.png",
+      "types": [
+        "rock",
+        "grass"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-19T01:32:45.027Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T01:32:45.027Z",
+      "lastPulledAt": "2026-12-19T01:32:45.027Z"
     },
     "350": {
       "id": 350,
