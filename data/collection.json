@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 409,
-  "updatedAt": "2026-12-19T17:27:50.222Z",
+  "totalPulls": 410,
+  "updatedAt": "2026-12-19T20:26:58.384Z",
   "lastPull": {
-    "id": 271,
-    "name": "lombre",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/271.png",
+    "id": 964,
+    "name": "palafin-zero",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/964.png",
     "types": [
-      "water",
-      "grass"
+      "water"
     ],
-    "totalStats": 340,
-    "grade": "N",
-    "pulledAt": "2026-12-19T17:27:50.222Z"
+    "totalStats": 457,
+    "grade": "R",
+    "pulledAt": "2026-12-19T20:26:58.384Z"
   },
   "pulls": [
+    {
+      "id": 964,
+      "name": "palafin-zero",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/964.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 457,
+      "grade": "R",
+      "pulledAt": "2026-12-19T20:26:58.384Z"
+    },
     {
       "id": 271,
       "name": "lombre",
@@ -117,18 +127,6 @@
       "totalStats": 290,
       "grade": "N",
       "pulledAt": "2026-12-18T01:39:54.010Z"
-    },
-    {
-      "id": 208,
-      "name": "steelix",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/208.png",
-      "types": [
-        "steel",
-        "ground"
-      ],
-      "totalStats": 510,
-      "grade": "SR",
-      "pulledAt": "2026-12-17T22:28:26.544Z"
     }
   ],
   "pokemon": {
@@ -5148,6 +5146,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-20T12:46:36.787Z",
       "lastPulledAt": "2026-11-20T12:46:36.787Z"
+    },
+    "964": {
+      "id": 964,
+      "name": "palafin-zero",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/964.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 457,
+      "grade": "R",
+      "pulledAt": "2026-12-19T20:26:58.384Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T20:26:58.384Z",
+      "lastPulledAt": "2026-12-19T20:26:58.384Z"
     },
     "965": {
       "id": 965,
