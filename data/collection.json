@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 408,
-  "updatedAt": "2026-12-19T12:55:49.976Z",
+  "totalPulls": 409,
+  "updatedAt": "2026-12-19T17:27:50.222Z",
   "lastPull": {
-    "id": 53,
-    "name": "persian",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/53.png",
+    "id": 271,
+    "name": "lombre",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/271.png",
     "types": [
-      "normal"
+      "water",
+      "grass"
     ],
-    "totalStats": 440,
-    "grade": "R",
-    "pulledAt": "2026-12-19T12:55:49.976Z"
+    "totalStats": 340,
+    "grade": "N",
+    "pulledAt": "2026-12-19T17:27:50.222Z"
   },
   "pulls": [
+    {
+      "id": 271,
+      "name": "lombre",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/271.png",
+      "types": [
+        "water",
+        "grass"
+      ],
+      "totalStats": 340,
+      "grade": "N",
+      "pulledAt": "2026-12-19T17:27:50.222Z"
+    },
     {
       "id": 53,
       "name": "persian",
@@ -116,17 +129,6 @@
       "totalStats": 510,
       "grade": "SR",
       "pulledAt": "2026-12-17T22:28:26.544Z"
-    },
-    {
-      "id": 161,
-      "name": "sentret",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/161.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 215,
-      "grade": "N",
-      "pulledAt": "2026-12-17T18:37:52.701Z"
     }
   ],
   "pokemon": {
@@ -1701,6 +1703,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T05:49:59.893Z",
       "lastPulledAt": "2026-09-26T05:49:59.893Z"
+    },
+    "271": {
+      "id": 271,
+      "name": "lombre",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/271.png",
+      "types": [
+        "water",
+        "grass"
+      ],
+      "totalStats": 340,
+      "grade": "N",
+      "pulledAt": "2026-12-19T17:27:50.222Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T17:27:50.222Z",
+      "lastPulledAt": "2026-12-19T17:27:50.222Z"
     },
     "280": {
       "id": 280,
