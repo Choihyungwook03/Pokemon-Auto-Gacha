@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 406,
-  "updatedAt": "2026-12-19T01:32:45.027Z",
+  "totalPulls": 407,
+  "updatedAt": "2026-12-19T06:55:16.148Z",
   "lastPull": {
-    "id": 346,
-    "name": "cradily",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/346.png",
+    "id": 489,
+    "name": "phione",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/489.png",
     "types": [
-      "rock",
-      "grass"
+      "water"
     ],
-    "totalStats": 495,
+    "totalStats": 480,
     "grade": "R",
-    "pulledAt": "2026-12-19T01:32:45.027Z"
+    "pulledAt": "2026-12-19T06:55:16.148Z"
   },
   "pulls": [
+    {
+      "id": 489,
+      "name": "phione",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/489.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-19T06:55:16.148Z"
+    },
     {
       "id": 346,
       "name": "cradily",
@@ -118,18 +128,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-17T13:38:11.350Z"
-    },
-    {
-      "id": 130,
-      "name": "gyarados",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/130.png",
-      "types": [
-        "water",
-        "flying"
-      ],
-      "totalStats": 540,
-      "grade": "SR",
-      "pulledAt": "2026-12-17T06:26:19.714Z"
     }
   ],
   "pokemon": {
@@ -2557,6 +2555,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-18T04:45:23.500Z",
       "lastPulledAt": "2026-10-18T04:45:23.500Z"
+    },
+    "489": {
+      "id": 489,
+      "name": "phione",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/489.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-19T06:55:16.148Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T06:55:16.148Z",
+      "lastPulledAt": "2026-12-19T06:55:16.148Z"
     },
     "490": {
       "id": 490,
