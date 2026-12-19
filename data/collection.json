@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 410,
-  "updatedAt": "2026-12-19T20:26:58.384Z",
+  "totalPulls": 411,
+  "updatedAt": "2026-12-19T23:17:25.045Z",
   "lastPull": {
-    "id": 964,
-    "name": "palafin-zero",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/964.png",
+    "id": 269,
+    "name": "dustox",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/269.png",
     "types": [
-      "water"
+      "bug",
+      "poison"
     ],
-    "totalStats": 457,
-    "grade": "R",
-    "pulledAt": "2026-12-19T20:26:58.384Z"
+    "totalStats": 385,
+    "grade": "N",
+    "pulledAt": "2026-12-19T23:17:25.045Z"
   },
   "pulls": [
+    {
+      "id": 269,
+      "name": "dustox",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/269.png",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "totalStats": 385,
+      "grade": "N",
+      "pulledAt": "2026-12-19T23:17:25.045Z"
+    },
     {
       "id": 964,
       "name": "palafin-zero",
@@ -116,17 +129,6 @@
       "totalStats": 523,
       "grade": "SR",
       "pulledAt": "2026-12-18T07:13:17.164Z"
-    },
-    {
-      "id": 574,
-      "name": "gothita",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/574.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 290,
-      "grade": "N",
-      "pulledAt": "2026-12-18T01:39:54.010Z"
     }
   ],
   "pokemon": {
@@ -1697,10 +1699,10 @@
       "totalStats": 385,
       "grade": "N",
       "pulledAt": "2026-09-26T05:49:59.893Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T05:49:59.893Z",
-      "lastPulledAt": "2026-09-26T05:49:59.893Z"
+      "lastPulledAt": "2026-12-19T23:17:25.045Z"
     },
     "271": {
       "id": 271,
