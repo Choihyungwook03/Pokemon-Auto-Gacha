@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 413,
-  "updatedAt": "2026-12-20T07:53:59.266Z",
+  "totalPulls": 414,
+  "updatedAt": "2026-12-20T14:03:18.746Z",
   "lastPull": {
-    "id": 115,
-    "name": "kangaskhan",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/115.png",
+    "id": 880,
+    "name": "dracozolt",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/880.png",
     "types": [
-      "normal"
+      "electric",
+      "dragon"
     ],
-    "totalStats": 490,
-    "grade": "R",
-    "pulledAt": "2026-12-20T07:53:59.266Z"
+    "totalStats": 505,
+    "grade": "SR",
+    "pulledAt": "2026-12-20T14:03:18.746Z"
   },
   "pulls": [
+    {
+      "id": 880,
+      "name": "dracozolt",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/880.png",
+      "types": [
+        "electric",
+        "dragon"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-20T14:03:18.746Z"
+    },
     {
       "id": 115,
       "name": "kangaskhan",
@@ -116,18 +129,6 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-12-18T22:28:50.381Z"
-    },
-    {
-      "id": 760,
-      "name": "bewear",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/760.png",
-      "types": [
-        "normal",
-        "fighting"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-18T18:43:04.044Z"
     }
   ],
   "pokemon": {
@@ -4725,6 +4726,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-20T04:01:45.723Z",
       "lastPulledAt": "2026-11-30T22:56:54.124Z"
+    },
+    "880": {
+      "id": 880,
+      "name": "dracozolt",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/880.png",
+      "types": [
+        "electric",
+        "dragon"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-20T14:03:18.746Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T14:03:18.746Z",
+      "lastPulledAt": "2026-12-20T14:03:18.746Z"
     },
     "882": {
       "id": 882,
