@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 412,
-  "updatedAt": "2026-12-20T02:00:04.942Z",
+  "totalPulls": 413,
+  "updatedAt": "2026-12-20T07:53:59.266Z",
   "lastPull": {
-    "id": 352,
-    "name": "kecleon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/352.png",
+    "id": 115,
+    "name": "kangaskhan",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/115.png",
     "types": [
       "normal"
     ],
-    "totalStats": 440,
+    "totalStats": 490,
     "grade": "R",
-    "pulledAt": "2026-12-20T02:00:04.942Z"
+    "pulledAt": "2026-12-20T07:53:59.266Z"
   },
   "pulls": [
+    {
+      "id": 115,
+      "name": "kangaskhan",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/115.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-20T07:53:59.266Z"
+    },
     {
       "id": 352,
       "name": "kecleon",
@@ -117,17 +128,6 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-12-18T18:43:04.044Z"
-    },
-    {
-      "id": 258,
-      "name": "mudkip",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/258.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 310,
-      "grade": "N",
-      "pulledAt": "2026-12-18T13:58:34.359Z"
     }
   ],
   "pokemon": {
@@ -738,6 +738,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-08T04:26:14.465Z",
       "lastPulledAt": "2026-10-08T04:26:14.465Z"
+    },
+    "115": {
+      "id": 115,
+      "name": "kangaskhan",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/115.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-20T07:53:59.266Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T07:53:59.266Z",
+      "lastPulledAt": "2026-12-20T07:53:59.266Z"
     },
     "118": {
       "id": 118,
