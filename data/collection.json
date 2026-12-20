@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 415,
-  "updatedAt": "2026-12-20T18:16:14.386Z",
+  "totalPulls": 416,
+  "updatedAt": "2026-12-20T21:45:14.876Z",
   "lastPull": {
-    "id": 359,
-    "name": "absol",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/359.png",
+    "id": 972,
+    "name": "houndstone",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/972.png",
     "types": [
-      "dark"
+      "ghost"
     ],
-    "totalStats": 465,
+    "totalStats": 488,
     "grade": "R",
-    "pulledAt": "2026-12-20T18:16:14.386Z"
+    "pulledAt": "2026-12-20T21:45:14.876Z"
   },
   "pulls": [
+    {
+      "id": 972,
+      "name": "houndstone",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/972.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 488,
+      "grade": "R",
+      "pulledAt": "2026-12-20T21:45:14.876Z"
+    },
     {
       "id": 359,
       "name": "absol",
@@ -115,18 +126,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-19T06:55:16.148Z"
-    },
-    {
-      "id": 346,
-      "name": "cradily",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/346.png",
-      "types": [
-        "rock",
-        "grass"
-      ],
-      "totalStats": 495,
-      "grade": "R",
-      "pulledAt": "2026-12-19T01:32:45.027Z"
     }
   ],
   "pokemon": {
@@ -5269,6 +5268,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-27T01:45:26.212Z",
       "lastPulledAt": "2026-09-27T01:45:26.212Z"
+    },
+    "972": {
+      "id": 972,
+      "name": "houndstone",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/972.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 488,
+      "grade": "R",
+      "pulledAt": "2026-12-20T21:45:14.876Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T21:45:14.876Z",
+      "lastPulledAt": "2026-12-20T21:45:14.876Z"
     },
     "973": {
       "id": 973,
