@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 419,
-  "updatedAt": "2026-12-21T15:57:56.811Z",
+  "totalPulls": 420,
+  "updatedAt": "2026-12-21T22:52:46.973Z",
   "lastPull": {
-    "id": 405,
-    "name": "luxray",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/405.png",
+    "id": 870,
+    "name": "falinks",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/870.png",
     "types": [
-      "electric"
+      "fighting"
     ],
-    "totalStats": 523,
-    "grade": "SR",
-    "pulledAt": "2026-12-21T15:57:56.811Z"
+    "totalStats": 470,
+    "grade": "R",
+    "pulledAt": "2026-12-21T22:52:46.973Z"
   },
   "pulls": [
+    {
+      "id": 870,
+      "name": "falinks",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/870.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 470,
+      "grade": "R",
+      "pulledAt": "2026-12-21T22:52:46.973Z"
+    },
     {
       "id": 405,
       "name": "luxray",
@@ -116,17 +127,6 @@
       "totalStats": 385,
       "grade": "N",
       "pulledAt": "2026-12-19T23:17:25.045Z"
-    },
-    {
-      "id": 964,
-      "name": "palafin-zero",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/964.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 457,
-      "grade": "R",
-      "pulledAt": "2026-12-19T20:26:58.384Z"
     }
   ],
   "pokemon": {
@@ -4724,6 +4724,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-18T17:15:53.211Z",
       "lastPulledAt": "2026-09-18T17:15:53.211Z"
+    },
+    "870": {
+      "id": 870,
+      "name": "falinks",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/870.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 470,
+      "grade": "R",
+      "pulledAt": "2026-12-21T22:52:46.973Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-21T22:52:46.973Z",
+      "lastPulledAt": "2026-12-21T22:52:46.973Z"
     },
     "873": {
       "id": 873,
