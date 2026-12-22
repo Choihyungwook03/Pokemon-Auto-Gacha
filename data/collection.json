@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 423,
-  "updatedAt": "2026-12-22T17:43:58.544Z",
+  "totalPulls": 424,
+  "updatedAt": "2026-12-22T22:30:28.401Z",
   "lastPull": {
-    "id": 473,
-    "name": "mamoswine",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/473.png",
+    "id": 1011,
+    "name": "dipplin",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1011.png",
     "types": [
-      "ice",
-      "ground"
+      "grass",
+      "dragon"
     ],
-    "totalStats": 530,
-    "grade": "SR",
-    "pulledAt": "2026-12-22T17:43:58.544Z"
+    "totalStats": 485,
+    "grade": "R",
+    "pulledAt": "2026-12-22T22:30:28.401Z"
   },
   "pulls": [
+    {
+      "id": 1011,
+      "name": "dipplin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1011.png",
+      "types": [
+        "grass",
+        "dragon"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-22T22:30:28.401Z"
+    },
     {
       "id": 473,
       "name": "mamoswine",
@@ -118,18 +130,6 @@
       "totalStats": 465,
       "grade": "R",
       "pulledAt": "2026-12-20T18:16:14.386Z"
-    },
-    {
-      "id": 880,
-      "name": "dracozolt",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/880.png",
-      "types": [
-        "electric",
-        "dragon"
-      ],
-      "totalStats": 505,
-      "grade": "SR",
-      "pulledAt": "2026-12-20T14:03:18.746Z"
     }
   ],
   "pokemon": {
@@ -5523,6 +5523,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-01T01:30:19.062Z",
       "lastPulledAt": "2026-11-01T01:30:19.062Z"
+    },
+    "1011": {
+      "id": 1011,
+      "name": "dipplin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1011.png",
+      "types": [
+        "grass",
+        "dragon"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-22T22:30:28.401Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-22T22:30:28.401Z",
+      "lastPulledAt": "2026-12-22T22:30:28.401Z"
     },
     "1012": {
       "id": 1012,
