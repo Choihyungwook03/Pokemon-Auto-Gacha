@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 422,
-  "updatedAt": "2026-12-22T10:48:12.332Z",
+  "totalPulls": 423,
+  "updatedAt": "2026-12-22T17:43:58.544Z",
   "lastPull": {
-    "id": 625,
-    "name": "bisharp",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/625.png",
+    "id": 473,
+    "name": "mamoswine",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/473.png",
     "types": [
-      "dark",
-      "steel"
+      "ice",
+      "ground"
     ],
-    "totalStats": 490,
-    "grade": "R",
-    "pulledAt": "2026-12-22T10:48:12.332Z"
+    "totalStats": 530,
+    "grade": "SR",
+    "pulledAt": "2026-12-22T17:43:58.544Z"
   },
   "pulls": [
+    {
+      "id": 473,
+      "name": "mamoswine",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/473.png",
+      "types": [
+        "ice",
+        "ground"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-22T17:43:58.544Z"
+    },
     {
       "id": 625,
       "name": "bisharp",
@@ -118,17 +130,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-12-20T14:03:18.746Z"
-    },
-    {
-      "id": 115,
-      "name": "kangaskhan",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/115.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-12-20T07:53:59.266Z"
     }
   ],
   "pokemon": {
@@ -2583,10 +2584,10 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-10-14T20:53:01.645Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-14T20:53:01.645Z",
-      "lastPulledAt": "2026-10-14T20:53:01.645Z"
+      "lastPulledAt": "2026-12-22T17:43:58.544Z"
     },
     "481": {
       "id": 481,
