@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 424,
-  "updatedAt": "2026-12-22T22:30:28.401Z",
+  "totalPulls": 425,
+  "updatedAt": "2026-12-23T02:53:29.127Z",
   "lastPull": {
-    "id": 1011,
-    "name": "dipplin",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1011.png",
+    "id": 525,
+    "name": "boldore",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/525.png",
     "types": [
-      "grass",
-      "dragon"
+      "rock"
     ],
-    "totalStats": 485,
-    "grade": "R",
-    "pulledAt": "2026-12-22T22:30:28.401Z"
+    "totalStats": 390,
+    "grade": "N",
+    "pulledAt": "2026-12-23T02:53:29.127Z"
   },
   "pulls": [
+    {
+      "id": 525,
+      "name": "boldore",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/525.png",
+      "types": [
+        "rock"
+      ],
+      "totalStats": 390,
+      "grade": "N",
+      "pulledAt": "2026-12-23T02:53:29.127Z"
+    },
     {
       "id": 1011,
       "name": "dipplin",
@@ -119,17 +129,6 @@
       "totalStats": 488,
       "grade": "R",
       "pulledAt": "2026-12-20T21:45:14.876Z"
-    },
-    {
-      "id": 359,
-      "name": "absol",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/359.png",
-      "types": [
-        "dark"
-      ],
-      "totalStats": 465,
-      "grade": "R",
-      "pulledAt": "2026-12-20T18:16:14.386Z"
     }
   ],
   "pokemon": {
@@ -2796,10 +2795,10 @@
       "totalStats": 390,
       "grade": "N",
       "pulledAt": "2026-09-18T09:22:44.710Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-18T09:22:44.710Z",
-      "lastPulledAt": "2026-09-18T09:22:44.710Z"
+      "lastPulledAt": "2026-12-23T02:53:29.127Z"
     },
     "526": {
       "id": 526,
