@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 431,
-  "updatedAt": "2026-12-24T15:55:47.360Z",
+  "totalPulls": 432,
+  "updatedAt": "2026-12-24T21:01:05.735Z",
   "lastPull": {
-    "id": 941,
-    "name": "kilowattrel",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/941.png",
+    "id": 827,
+    "name": "nickit",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/827.png",
     "types": [
-      "electric",
-      "flying"
+      "dark"
     ],
-    "totalStats": 490,
-    "grade": "R",
-    "pulledAt": "2026-12-24T15:55:47.360Z"
+    "totalStats": 245,
+    "grade": "N",
+    "pulledAt": "2026-12-24T21:01:05.735Z"
   },
   "pulls": [
+    {
+      "id": 827,
+      "name": "nickit",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/827.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 245,
+      "grade": "N",
+      "pulledAt": "2026-12-24T21:01:05.735Z"
+    },
     {
       "id": 941,
       "name": "kilowattrel",
@@ -118,18 +128,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-22T17:43:58.544Z"
-    },
-    {
-      "id": 625,
-      "name": "bisharp",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/625.png",
-      "types": [
-        "dark",
-        "steel"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-12-22T10:48:12.332Z"
     }
   ],
   "pokemon": {
@@ -4619,6 +4617,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-29T23:00:55.310Z",
       "lastPulledAt": "2026-10-29T23:00:55.310Z"
+    },
+    "827": {
+      "id": 827,
+      "name": "nickit",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/827.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 245,
+      "grade": "N",
+      "pulledAt": "2026-12-24T21:01:05.735Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-24T21:01:05.735Z",
+      "lastPulledAt": "2026-12-24T21:01:05.735Z"
     },
     "829": {
       "id": 829,
