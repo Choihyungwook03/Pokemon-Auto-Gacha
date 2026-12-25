@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 433,
-  "updatedAt": "2026-12-25T01:14:51.366Z",
+  "totalPulls": 434,
+  "updatedAt": "2026-12-25T07:43:36.434Z",
   "lastPull": {
-    "id": 201,
-    "name": "unown",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/201.png",
+    "id": 699,
+    "name": "aurorus",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/699.png",
     "types": [
-      "psychic"
+      "rock",
+      "ice"
     ],
-    "totalStats": 336,
-    "grade": "N",
-    "pulledAt": "2026-12-25T01:14:51.366Z"
+    "totalStats": 521,
+    "grade": "SR",
+    "pulledAt": "2026-12-25T07:43:36.434Z"
   },
   "pulls": [
+    {
+      "id": 699,
+      "name": "aurorus",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/699.png",
+      "types": [
+        "rock",
+        "ice"
+      ],
+      "totalStats": 521,
+      "grade": "SR",
+      "pulledAt": "2026-12-25T07:43:36.434Z"
+    },
     {
       "id": 201,
       "name": "unown",
@@ -115,18 +128,6 @@
       "totalStats": 390,
       "grade": "N",
       "pulledAt": "2026-12-23T02:53:29.127Z"
-    },
-    {
-      "id": 1011,
-      "name": "dipplin",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1011.png",
-      "types": [
-        "grass",
-        "dragon"
-      ],
-      "totalStats": 485,
-      "grade": "R",
-      "pulledAt": "2026-12-22T22:30:28.401Z"
     }
   ],
   "pokemon": {
@@ -3867,6 +3868,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-21T14:07:06.624Z",
       "lastPulledAt": "2026-10-05T17:13:21.561Z"
+    },
+    "699": {
+      "id": 699,
+      "name": "aurorus",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/699.png",
+      "types": [
+        "rock",
+        "ice"
+      ],
+      "totalStats": 521,
+      "grade": "SR",
+      "pulledAt": "2026-12-25T07:43:36.434Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-25T07:43:36.434Z",
+      "lastPulledAt": "2026-12-25T07:43:36.434Z"
     },
     "702": {
       "id": 702,
