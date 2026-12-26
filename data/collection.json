@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 438,
-  "updatedAt": "2026-12-26T06:35:51.674Z",
+  "totalPulls": 439,
+  "updatedAt": "2026-12-26T13:41:17.250Z",
   "lastPull": {
-    "id": 907,
-    "name": "floragato",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png",
+    "id": 601,
+    "name": "klinklang",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/601.png",
     "types": [
-      "grass"
+      "steel"
     ],
-    "totalStats": 410,
-    "grade": "R",
-    "pulledAt": "2026-12-26T06:35:51.674Z"
+    "totalStats": 520,
+    "grade": "SR",
+    "pulledAt": "2026-12-26T13:41:17.250Z"
   },
   "pulls": [
+    {
+      "id": 601,
+      "name": "klinklang",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/601.png",
+      "types": [
+        "steel"
+      ],
+      "totalStats": 520,
+      "grade": "SR",
+      "pulledAt": "2026-12-26T13:41:17.250Z"
+    },
     {
       "id": 907,
       "name": "floragato",
@@ -117,17 +128,6 @@
       "totalStats": 430,
       "grade": "R",
       "pulledAt": "2026-12-24T08:39:37.593Z"
-    },
-    {
-      "id": 749,
-      "name": "mudbray",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/749.png",
-      "types": [
-        "ground"
-      ],
-      "totalStats": 385,
-      "grade": "N",
-      "pulledAt": "2026-12-24T01:59:15.902Z"
     }
   ],
   "pokemon": {
@@ -3307,6 +3307,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-06T03:04:42.600Z",
       "lastPulledAt": "2026-10-06T03:04:42.600Z"
+    },
+    "601": {
+      "id": 601,
+      "name": "klinklang",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/601.png",
+      "types": [
+        "steel"
+      ],
+      "totalStats": 520,
+      "grade": "SR",
+      "pulledAt": "2026-12-26T13:41:17.250Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T13:41:17.250Z",
+      "lastPulledAt": "2026-12-26T13:41:17.250Z"
     },
     "605": {
       "id": 605,
