@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 437,
-  "updatedAt": "2026-12-26T00:32:59.984Z",
+  "totalPulls": 438,
+  "updatedAt": "2026-12-26T06:35:51.674Z",
   "lastPull": {
-    "id": 500,
-    "name": "emboar",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/500.png",
+    "id": 907,
+    "name": "floragato",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png",
     "types": [
-      "fire",
-      "fighting"
+      "grass"
     ],
-    "totalStats": 528,
-    "grade": "SR",
-    "pulledAt": "2026-12-26T00:32:59.984Z"
+    "totalStats": 410,
+    "grade": "R",
+    "pulledAt": "2026-12-26T06:35:51.674Z"
   },
   "pulls": [
+    {
+      "id": 907,
+      "name": "floragato",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-26T06:35:51.674Z"
+    },
     {
       "id": 500,
       "name": "emboar",
@@ -118,18 +128,6 @@
       "totalStats": 385,
       "grade": "N",
       "pulledAt": "2026-12-24T01:59:15.902Z"
-    },
-    {
-      "id": 566,
-      "name": "archen",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/566.png",
-      "types": [
-        "rock",
-        "flying"
-      ],
-      "totalStats": 401,
-      "grade": "R",
-      "pulledAt": "2026-12-23T21:48:40.980Z"
     }
   ],
   "pokemon": {
@@ -5066,10 +5064,10 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-10-26T01:49:27.847Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-26T01:49:27.847Z",
-      "lastPulledAt": "2026-12-08T20:42:41.941Z"
+      "lastPulledAt": "2026-12-26T06:35:51.674Z"
     },
     "909": {
       "id": 909,
