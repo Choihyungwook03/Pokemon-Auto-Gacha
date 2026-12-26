@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 440,
-  "updatedAt": "2026-12-26T18:27:33.907Z",
+  "totalPulls": 441,
+  "updatedAt": "2026-12-26T22:17:12.034Z",
   "lastPull": {
-    "id": 851,
-    "name": "centiskorch",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/851.png",
+    "id": 137,
+    "name": "porygon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/137.png",
     "types": [
-      "fire",
-      "bug"
+      "normal"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2026-12-26T18:27:33.907Z"
+    "totalStats": 395,
+    "grade": "N",
+    "pulledAt": "2026-12-26T22:17:12.034Z"
   },
   "pulls": [
+    {
+      "id": 137,
+      "name": "porygon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/137.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 395,
+      "grade": "N",
+      "pulledAt": "2026-12-26T22:17:12.034Z"
+    },
     {
       "id": 851,
       "name": "centiskorch",
@@ -117,18 +127,6 @@
       "totalStats": 245,
       "grade": "N",
       "pulledAt": "2026-12-24T21:01:05.735Z"
-    },
-    {
-      "id": 941,
-      "name": "kilowattrel",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/941.png",
-      "types": [
-        "electric",
-        "flying"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-12-24T15:55:47.360Z"
     }
   ],
   "pokemon": {
@@ -924,6 +922,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-30T23:52:30.146Z",
       "lastPulledAt": "2026-10-30T23:52:30.146Z"
+    },
+    "137": {
+      "id": 137,
+      "name": "porygon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/137.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 395,
+      "grade": "N",
+      "pulledAt": "2026-12-26T22:17:12.034Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T22:17:12.034Z",
+      "lastPulledAt": "2026-12-26T22:17:12.034Z"
     },
     "139": {
       "id": 139,
