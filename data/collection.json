@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 436,
-  "updatedAt": "2026-12-25T20:37:12.473Z",
+  "totalPulls": 437,
+  "updatedAt": "2026-12-26T00:32:59.984Z",
   "lastPull": {
-    "id": 404,
-    "name": "luxio",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/404.png",
+    "id": 500,
+    "name": "emboar",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/500.png",
     "types": [
-      "electric"
+      "fire",
+      "fighting"
     ],
-    "totalStats": 363,
-    "grade": "N",
-    "pulledAt": "2026-12-25T20:37:12.473Z"
+    "totalStats": 528,
+    "grade": "SR",
+    "pulledAt": "2026-12-26T00:32:59.984Z"
   },
   "pulls": [
+    {
+      "id": 500,
+      "name": "emboar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/500.png",
+      "types": [
+        "fire",
+        "fighting"
+      ],
+      "totalStats": 528,
+      "grade": "SR",
+      "pulledAt": "2026-12-26T00:32:59.984Z"
+    },
     {
       "id": 404,
       "name": "luxio",
@@ -117,17 +130,6 @@
       "totalStats": 401,
       "grade": "R",
       "pulledAt": "2026-12-23T21:48:40.980Z"
-    },
-    {
-      "id": 237,
-      "name": "hitmontop",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/237.png",
-      "types": [
-        "fighting"
-      ],
-      "totalStats": 455,
-      "grade": "R",
-      "pulledAt": "2026-12-23T16:51:21.037Z"
     }
   ],
   "pokemon": {
@@ -2720,10 +2722,10 @@
       "totalStats": 528,
       "grade": "SR",
       "pulledAt": "2026-09-26T00:53:39.293Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T00:53:39.293Z",
-      "lastPulledAt": "2026-10-20T17:19:48.100Z"
+      "lastPulledAt": "2026-12-26T00:32:59.984Z"
     },
     "501": {
       "id": 501,
