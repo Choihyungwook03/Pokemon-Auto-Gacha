@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 443,
-  "updatedAt": "2026-12-27T07:49:41.861Z",
+  "totalPulls": 444,
+  "updatedAt": "2026-12-27T14:53:01.332Z",
   "lastPull": {
-    "id": 262,
-    "name": "mightyena",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/262.png",
+    "id": 65,
+    "name": "alakazam",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png",
     "types": [
-      "dark"
+      "psychic"
     ],
-    "totalStats": 420,
-    "grade": "R",
-    "pulledAt": "2026-12-27T07:49:41.861Z"
+    "totalStats": 500,
+    "grade": "SR",
+    "pulledAt": "2026-12-27T14:53:01.332Z"
   },
   "pulls": [
+    {
+      "id": 65,
+      "name": "alakazam",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-27T14:53:01.332Z"
+    },
     {
       "id": 262,
       "name": "mightyena",
@@ -115,18 +126,6 @@
       "totalStats": 474,
       "grade": "R",
       "pulledAt": "2026-12-25T15:15:00.354Z"
-    },
-    {
-      "id": 699,
-      "name": "aurorus",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/699.png",
-      "types": [
-        "rock",
-        "ice"
-      ],
-      "totalStats": 521,
-      "grade": "SR",
-      "pulledAt": "2026-12-25T07:43:36.434Z"
     }
   ],
   "pokemon": {
@@ -499,10 +498,10 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-09-21T01:38:31.312Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-21T01:38:31.312Z",
-      "lastPulledAt": "2026-09-21T01:38:31.312Z"
+      "lastPulledAt": "2026-12-27T14:53:01.332Z"
     },
     "69": {
       "id": 69,
