@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 445,
-  "updatedAt": "2026-12-27T19:25:05.924Z",
+  "totalPulls": 446,
+  "updatedAt": "2026-12-27T23:06:04.074Z",
   "lastPull": {
-    "id": 256,
-    "name": "combusken",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/256.png",
+    "id": 355,
+    "name": "duskull",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/355.png",
     "types": [
-      "fire",
-      "fighting"
+      "ghost"
     ],
-    "totalStats": 405,
-    "grade": "R",
-    "pulledAt": "2026-12-27T19:25:05.924Z"
+    "totalStats": 295,
+    "grade": "N",
+    "pulledAt": "2026-12-27T23:06:04.074Z"
   },
   "pulls": [
+    {
+      "id": 355,
+      "name": "duskull",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/355.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 295,
+      "grade": "N",
+      "pulledAt": "2026-12-27T23:06:04.074Z"
+    },
     {
       "id": 256,
       "name": "combusken",
@@ -116,17 +126,6 @@
       "totalStats": 528,
       "grade": "SR",
       "pulledAt": "2026-12-26T00:32:59.984Z"
-    },
-    {
-      "id": 404,
-      "name": "luxio",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/404.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 363,
-      "grade": "N",
-      "pulledAt": "2026-12-25T20:37:12.473Z"
     }
   ],
   "pokemon": {
@@ -2119,6 +2118,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-16T15:17:39.787Z",
       "lastPulledAt": "2026-10-16T15:17:39.787Z"
+    },
+    "355": {
+      "id": 355,
+      "name": "duskull",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/355.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 295,
+      "grade": "N",
+      "pulledAt": "2026-12-27T23:06:04.074Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T23:06:04.074Z",
+      "lastPulledAt": "2026-12-27T23:06:04.074Z"
     },
     "358": {
       "id": 358,
