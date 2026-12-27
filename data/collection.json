@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 442,
-  "updatedAt": "2026-12-27T01:40:27.878Z",
+  "totalPulls": 443,
+  "updatedAt": "2026-12-27T07:49:41.861Z",
   "lastPull": {
-    "id": 960,
-    "name": "wiglett",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/960.png",
+    "id": 262,
+    "name": "mightyena",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/262.png",
     "types": [
-      "water"
+      "dark"
     ],
-    "totalStats": 245,
-    "grade": "N",
-    "pulledAt": "2026-12-27T01:40:27.878Z"
+    "totalStats": 420,
+    "grade": "R",
+    "pulledAt": "2026-12-27T07:49:41.861Z"
   },
   "pulls": [
+    {
+      "id": 262,
+      "name": "mightyena",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/262.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-27T07:49:41.861Z"
+    },
     {
       "id": 960,
       "name": "wiglett",
@@ -116,17 +127,6 @@
       "totalStats": 521,
       "grade": "SR",
       "pulledAt": "2026-12-25T07:43:36.434Z"
-    },
-    {
-      "id": 201,
-      "name": "unown",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/201.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 336,
-      "grade": "N",
-      "pulledAt": "2026-12-25T01:14:51.366Z"
     }
   ],
   "pokemon": {
@@ -1747,6 +1747,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-18T21:55:09.764Z",
       "lastPulledAt": "2026-09-18T21:55:09.764Z"
+    },
+    "262": {
+      "id": 262,
+      "name": "mightyena",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/262.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-27T07:49:41.861Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T07:49:41.861Z",
+      "lastPulledAt": "2026-12-27T07:49:41.861Z"
     },
     "265": {
       "id": 265,
