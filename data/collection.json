@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 441,
-  "updatedAt": "2026-12-26T22:17:12.034Z",
+  "totalPulls": 442,
+  "updatedAt": "2026-12-27T01:40:27.878Z",
   "lastPull": {
-    "id": 137,
-    "name": "porygon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/137.png",
+    "id": 960,
+    "name": "wiglett",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/960.png",
     "types": [
-      "normal"
+      "water"
     ],
-    "totalStats": 395,
+    "totalStats": 245,
     "grade": "N",
-    "pulledAt": "2026-12-26T22:17:12.034Z"
+    "pulledAt": "2026-12-27T01:40:27.878Z"
   },
   "pulls": [
+    {
+      "id": 960,
+      "name": "wiglett",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/960.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 245,
+      "grade": "N",
+      "pulledAt": "2026-12-27T01:40:27.878Z"
+    },
     {
       "id": 137,
       "name": "porygon",
@@ -116,17 +127,6 @@
       "totalStats": 336,
       "grade": "N",
       "pulledAt": "2026-12-25T01:14:51.366Z"
-    },
-    {
-      "id": 827,
-      "name": "nickit",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/827.png",
-      "types": [
-        "dark"
-      ],
-      "totalStats": 245,
-      "grade": "N",
-      "pulledAt": "2026-12-24T21:01:05.735Z"
     }
   ],
   "pokemon": {
@@ -5404,10 +5404,10 @@
       "totalStats": 245,
       "grade": "N",
       "pulledAt": "2026-12-05T04:36:38.811Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-05T04:36:38.811Z",
-      "lastPulledAt": "2026-12-05T04:36:38.811Z"
+      "lastPulledAt": "2026-12-27T01:40:27.878Z"
     },
     "963": {
       "id": 963,
