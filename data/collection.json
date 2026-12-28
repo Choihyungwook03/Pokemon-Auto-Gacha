@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 448,
-  "updatedAt": "2026-12-28T10:28:09.724Z",
+  "totalPulls": 449,
+  "updatedAt": "2026-12-28T21:00:54.995Z",
   "lastPull": {
-    "id": 396,
-    "name": "starly",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/396.png",
+    "id": 948,
+    "name": "toedscool",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/948.png",
     "types": [
-      "normal",
-      "flying"
+      "ground",
+      "grass"
     ],
-    "totalStats": 245,
+    "totalStats": 335,
     "grade": "N",
-    "pulledAt": "2026-12-28T10:28:09.724Z"
+    "pulledAt": "2026-12-28T21:00:54.995Z"
   },
   "pulls": [
+    {
+      "id": 948,
+      "name": "toedscool",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/948.png",
+      "types": [
+        "ground",
+        "grass"
+      ],
+      "totalStats": 335,
+      "grade": "N",
+      "pulledAt": "2026-12-28T21:00:54.995Z"
+    },
     {
       "id": 396,
       "name": "starly",
@@ -117,17 +129,6 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-12-26T18:27:33.907Z"
-    },
-    {
-      "id": 601,
-      "name": "klinklang",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/601.png",
-      "types": [
-        "steel"
-      ],
-      "totalStats": 520,
-      "grade": "SR",
-      "pulledAt": "2026-12-26T13:41:17.250Z"
     }
   ],
   "pokemon": {
@@ -5392,6 +5393,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-17T18:08:32.736Z",
       "lastPulledAt": "2026-10-17T18:08:32.736Z"
+    },
+    "948": {
+      "id": 948,
+      "name": "toedscool",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/948.png",
+      "types": [
+        "ground",
+        "grass"
+      ],
+      "totalStats": 335,
+      "grade": "N",
+      "pulledAt": "2026-12-28T21:00:54.995Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-28T21:00:54.995Z",
+      "lastPulledAt": "2026-12-28T21:00:54.995Z"
     },
     "949": {
       "id": 949,
