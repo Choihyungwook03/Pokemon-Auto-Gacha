@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 447,
-  "updatedAt": "2026-12-28T02:48:19.749Z",
+  "totalPulls": 448,
+  "updatedAt": "2026-12-28T10:28:09.724Z",
   "lastPull": {
-    "id": 193,
-    "name": "yanma",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/193.png",
+    "id": 396,
+    "name": "starly",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/396.png",
     "types": [
-      "bug",
+      "normal",
       "flying"
     ],
-    "totalStats": 390,
+    "totalStats": 245,
     "grade": "N",
-    "pulledAt": "2026-12-28T02:48:19.749Z"
+    "pulledAt": "2026-12-28T10:28:09.724Z"
   },
   "pulls": [
+    {
+      "id": 396,
+      "name": "starly",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/396.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 245,
+      "grade": "N",
+      "pulledAt": "2026-12-28T10:28:09.724Z"
+    },
     {
       "id": 193,
       "name": "yanma",
@@ -116,17 +128,6 @@
       "totalStats": 520,
       "grade": "SR",
       "pulledAt": "2026-12-26T13:41:17.250Z"
-    },
-    {
-      "id": 907,
-      "name": "floragato",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 410,
-      "grade": "R",
-      "pulledAt": "2026-12-26T06:35:51.674Z"
     }
   ],
   "pokemon": {
@@ -2317,10 +2318,10 @@
       "totalStats": 245,
       "grade": "N",
       "pulledAt": "2026-10-31T10:17:39.489Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-31T10:17:39.489Z",
-      "lastPulledAt": "2026-10-31T10:17:39.489Z"
+      "lastPulledAt": "2026-12-28T10:28:09.724Z"
     },
     "399": {
       "id": 399,
