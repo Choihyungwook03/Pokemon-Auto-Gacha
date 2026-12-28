@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 446,
-  "updatedAt": "2026-12-27T23:06:04.074Z",
+  "totalPulls": 447,
+  "updatedAt": "2026-12-28T02:48:19.749Z",
   "lastPull": {
-    "id": 355,
-    "name": "duskull",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/355.png",
+    "id": 193,
+    "name": "yanma",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/193.png",
     "types": [
-      "ghost"
+      "bug",
+      "flying"
     ],
-    "totalStats": 295,
+    "totalStats": 390,
     "grade": "N",
-    "pulledAt": "2026-12-27T23:06:04.074Z"
+    "pulledAt": "2026-12-28T02:48:19.749Z"
   },
   "pulls": [
+    {
+      "id": 193,
+      "name": "yanma",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/193.png",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "totalStats": 390,
+      "grade": "N",
+      "pulledAt": "2026-12-28T02:48:19.749Z"
+    },
     {
       "id": 355,
       "name": "duskull",
@@ -114,18 +127,6 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-12-26T06:35:51.674Z"
-    },
-    {
-      "id": 500,
-      "name": "emboar",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/500.png",
-      "types": [
-        "fire",
-        "fighting"
-      ],
-      "totalStats": 528,
-      "grade": "SR",
-      "pulledAt": "2026-12-26T00:32:59.984Z"
     }
   ],
   "pokemon": {
@@ -1232,6 +1233,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-20T09:56:55.800Z",
       "lastPulledAt": "2026-11-07T15:54:13.586Z"
+    },
+    "193": {
+      "id": 193,
+      "name": "yanma",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/193.png",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "totalStats": 390,
+      "grade": "N",
+      "pulledAt": "2026-12-28T02:48:19.749Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-28T02:48:19.749Z",
+      "lastPulledAt": "2026-12-28T02:48:19.749Z"
     },
     "194": {
       "id": 194,
