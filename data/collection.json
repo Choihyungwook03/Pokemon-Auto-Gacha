@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 451,
-  "updatedAt": "2026-12-29T11:39:26.265Z",
+  "totalPulls": 452,
+  "updatedAt": "2026-12-29T19:08:40.019Z",
   "lastPull": {
-    "id": 766,
-    "name": "passimian",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/766.png",
+    "id": 80,
+    "name": "slowbro",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png",
     "types": [
-      "fighting"
+      "water",
+      "psychic"
     ],
     "totalStats": 490,
     "grade": "R",
-    "pulledAt": "2026-12-29T11:39:26.265Z"
+    "pulledAt": "2026-12-29T19:08:40.019Z"
   },
   "pulls": [
+    {
+      "id": 80,
+      "name": "slowbro",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-29T19:08:40.019Z"
+    },
     {
       "id": 766,
       "name": "passimian",
@@ -117,17 +130,6 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-12-27T07:49:41.861Z"
-    },
-    {
-      "id": 960,
-      "name": "wiglett",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/960.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 245,
-      "grade": "N",
-      "pulledAt": "2026-12-27T01:40:27.878Z"
     }
   ],
   "pokemon": {
@@ -600,6 +602,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-01T09:14:57.046Z",
       "lastPulledAt": "2026-10-01T09:14:57.046Z"
+    },
+    "80": {
+      "id": 80,
+      "name": "slowbro",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-29T19:08:40.019Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-29T19:08:40.019Z",
+      "lastPulledAt": "2026-12-29T19:08:40.019Z"
     },
     "86": {
       "id": 86,
