@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 449,
-  "updatedAt": "2026-12-28T21:00:54.995Z",
+  "totalPulls": 450,
+  "updatedAt": "2026-12-29T03:38:08.257Z",
   "lastPull": {
-    "id": 948,
-    "name": "toedscool",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/948.png",
+    "id": 411,
+    "name": "bastiodon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/411.png",
     "types": [
-      "ground",
-      "grass"
+      "rock",
+      "steel"
     ],
-    "totalStats": 335,
-    "grade": "N",
-    "pulledAt": "2026-12-28T21:00:54.995Z"
+    "totalStats": 495,
+    "grade": "R",
+    "pulledAt": "2026-12-29T03:38:08.257Z"
   },
   "pulls": [
+    {
+      "id": 411,
+      "name": "bastiodon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/411.png",
+      "types": [
+        "rock",
+        "steel"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-29T03:38:08.257Z"
+    },
     {
       "id": 948,
       "name": "toedscool",
@@ -117,18 +129,6 @@
       "totalStats": 395,
       "grade": "N",
       "pulledAt": "2026-12-26T22:17:12.034Z"
-    },
-    {
-      "id": 851,
-      "name": "centiskorch",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/851.png",
-      "types": [
-        "fire",
-        "bug"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-12-26T18:27:33.907Z"
     }
   ],
   "pokemon": {
@@ -2429,6 +2429,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-25T21:53:25.705Z",
       "lastPulledAt": "2026-10-25T21:53:25.705Z"
+    },
+    "411": {
+      "id": 411,
+      "name": "bastiodon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/411.png",
+      "types": [
+        "rock",
+        "steel"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-29T03:38:08.257Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-29T03:38:08.257Z",
+      "lastPulledAt": "2026-12-29T03:38:08.257Z"
     },
     "412": {
       "id": 412,
