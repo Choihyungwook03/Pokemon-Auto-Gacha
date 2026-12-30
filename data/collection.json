@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 453,
-  "updatedAt": "2026-12-30T00:34:00.896Z",
+  "totalPulls": 454,
+  "updatedAt": "2026-12-30T07:12:30.044Z",
   "lastPull": {
-    "id": 982,
-    "name": "dudunsparce-two-segment",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/982.png",
+    "id": 941,
+    "name": "kilowattrel",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/941.png",
     "types": [
-      "normal"
+      "electric",
+      "flying"
     ],
-    "totalStats": 520,
-    "grade": "SR",
-    "pulledAt": "2026-12-30T00:34:00.896Z"
+    "totalStats": 490,
+    "grade": "R",
+    "pulledAt": "2026-12-30T07:12:30.044Z"
   },
   "pulls": [
+    {
+      "id": 941,
+      "name": "kilowattrel",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/941.png",
+      "types": [
+        "electric",
+        "flying"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-30T07:12:30.044Z"
+    },
     {
       "id": 982,
       "name": "dudunsparce-two-segment",
@@ -118,17 +131,6 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-12-27T19:25:05.924Z"
-    },
-    {
-      "id": 65,
-      "name": "alakazam",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-27T14:53:01.332Z"
     }
   ],
   "pokemon": {
@@ -5404,10 +5406,10 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-10-17T22:37:39.400Z",
-      "count": 3,
-      "fusionLevel": 0,
+      "count": 4,
+      "fusionLevel": 1,
       "firstPulledAt": "2026-10-17T22:37:39.400Z",
-      "lastPulledAt": "2026-12-24T15:55:47.360Z"
+      "lastPulledAt": "2026-12-30T07:12:30.044Z"
     },
     "944": {
       "id": 944,
