@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 455,
-  "updatedAt": "2026-12-30T15:16:28.698Z",
+  "totalPulls": 456,
+  "updatedAt": "2026-12-30T21:28:08.843Z",
   "lastPull": {
-    "id": 923,
-    "name": "pawmot",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/923.png",
+    "id": 705,
+    "name": "sliggoo",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/705.png",
     "types": [
-      "electric",
-      "fighting"
+      "dragon"
     ],
-    "totalStats": 490,
+    "totalStats": 452,
     "grade": "R",
-    "pulledAt": "2026-12-30T15:16:28.698Z"
+    "pulledAt": "2026-12-30T21:28:08.843Z"
   },
   "pulls": [
+    {
+      "id": 705,
+      "name": "sliggoo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/705.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 452,
+      "grade": "R",
+      "pulledAt": "2026-12-30T21:28:08.843Z"
+    },
     {
       "id": 923,
       "name": "pawmot",
@@ -120,17 +130,6 @@
       "totalStats": 390,
       "grade": "N",
       "pulledAt": "2026-12-28T02:48:19.749Z"
-    },
-    {
-      "id": 355,
-      "name": "duskull",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/355.png",
-      "types": [
-        "ghost"
-      ],
-      "totalStats": 295,
-      "grade": "N",
-      "pulledAt": "2026-12-27T23:06:04.074Z"
     }
   ],
   "pokemon": {
@@ -4058,6 +4057,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-22T03:40:08.961Z",
       "lastPulledAt": "2026-12-22T03:40:08.961Z"
+    },
+    "705": {
+      "id": 705,
+      "name": "sliggoo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/705.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 452,
+      "grade": "R",
+      "pulledAt": "2026-12-30T21:28:08.843Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-30T21:28:08.843Z",
+      "lastPulledAt": "2026-12-30T21:28:08.843Z"
     },
     "706": {
       "id": 706,
