@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 456,
-  "updatedAt": "2026-12-30T21:28:08.843Z",
+  "totalPulls": 457,
+  "updatedAt": "2026-12-31T01:51:48.373Z",
   "lastPull": {
-    "id": 705,
-    "name": "sliggoo",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/705.png",
+    "id": 776,
+    "name": "turtonator",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png",
     "types": [
+      "fire",
       "dragon"
     ],
-    "totalStats": 452,
+    "totalStats": 485,
     "grade": "R",
-    "pulledAt": "2026-12-30T21:28:08.843Z"
+    "pulledAt": "2026-12-31T01:51:48.373Z"
   },
   "pulls": [
+    {
+      "id": 776,
+      "name": "turtonator",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png",
+      "types": [
+        "fire",
+        "dragon"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-31T01:51:48.373Z"
+    },
     {
       "id": 705,
       "name": "sliggoo",
@@ -118,18 +131,6 @@
       "totalStats": 245,
       "grade": "N",
       "pulledAt": "2026-12-28T10:28:09.724Z"
-    },
-    {
-      "id": 193,
-      "name": "yanma",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/193.png",
-      "types": [
-        "bug",
-        "flying"
-      ],
-      "totalStats": 390,
-      "grade": "N",
-      "pulledAt": "2026-12-28T02:48:19.749Z"
     }
   ],
   "pokemon": {
@@ -4519,10 +4520,10 @@
       "totalStats": 485,
       "grade": "R",
       "pulledAt": "2026-12-16T18:20:34.158Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-16T18:20:34.158Z",
-      "lastPulledAt": "2026-12-16T18:20:34.158Z"
+      "lastPulledAt": "2026-12-31T01:51:48.373Z"
     },
     "777": {
       "id": 777,
