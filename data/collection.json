@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 458,
-  "updatedAt": "2026-12-31T08:56:47.090Z",
+  "totalPulls": 459,
+  "updatedAt": "2026-12-31T16:59:56.693Z",
   "lastPull": {
-    "id": 334,
-    "name": "altaria",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/334.png",
+    "id": 585,
+    "name": "deerling",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/585.png",
     "types": [
-      "dragon",
-      "flying"
+      "normal",
+      "grass"
     ],
-    "totalStats": 490,
-    "grade": "R",
-    "pulledAt": "2026-12-31T08:56:47.090Z"
+    "totalStats": 335,
+    "grade": "N",
+    "pulledAt": "2026-12-31T16:59:56.693Z"
   },
   "pulls": [
+    {
+      "id": 585,
+      "name": "deerling",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/585.png",
+      "types": [
+        "normal",
+        "grass"
+      ],
+      "totalStats": 335,
+      "grade": "N",
+      "pulledAt": "2026-12-31T16:59:56.693Z"
+    },
     {
       "id": 334,
       "name": "altaria",
@@ -119,18 +131,6 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-12-29T03:38:08.257Z"
-    },
-    {
-      "id": 948,
-      "name": "toedscool",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/948.png",
-      "types": [
-        "ground",
-        "grass"
-      ],
-      "totalStats": 335,
-      "grade": "N",
-      "pulledAt": "2026-12-28T21:00:54.995Z"
     }
   ],
   "pokemon": {
@@ -3320,10 +3320,10 @@
       "totalStats": 335,
       "grade": "N",
       "pulledAt": "2026-11-30T01:04:24.557Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-30T01:04:24.557Z",
-      "lastPulledAt": "2026-11-30T01:04:24.557Z"
+      "lastPulledAt": "2026-12-31T16:59:56.693Z"
     },
     "587": {
       "id": 587,
