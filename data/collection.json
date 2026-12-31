@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 459,
-  "updatedAt": "2026-12-31T16:59:56.693Z",
+  "totalPulls": 460,
+  "updatedAt": "2026-12-31T22:35:44.404Z",
   "lastPull": {
-    "id": 585,
-    "name": "deerling",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/585.png",
+    "id": 918,
+    "name": "spidops",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/918.png",
     "types": [
-      "normal",
-      "grass"
+      "bug"
     ],
-    "totalStats": 335,
-    "grade": "N",
-    "pulledAt": "2026-12-31T16:59:56.693Z"
+    "totalStats": 404,
+    "grade": "R",
+    "pulledAt": "2026-12-31T22:35:44.404Z"
   },
   "pulls": [
+    {
+      "id": 918,
+      "name": "spidops",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/918.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 404,
+      "grade": "R",
+      "pulledAt": "2026-12-31T22:35:44.404Z"
+    },
     {
       "id": 585,
       "name": "deerling",
@@ -119,18 +129,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-29T11:39:26.265Z"
-    },
-    {
-      "id": 411,
-      "name": "bastiodon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/411.png",
-      "types": [
-        "rock",
-        "steel"
-      ],
-      "totalStats": 495,
-      "grade": "R",
-      "pulledAt": "2026-12-29T03:38:08.257Z"
     }
   ],
   "pokemon": {
@@ -5332,6 +5330,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-23T09:32:05.165Z",
       "lastPulledAt": "2026-12-23T09:32:05.165Z"
+    },
+    "918": {
+      "id": 918,
+      "name": "spidops",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/918.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 404,
+      "grade": "R",
+      "pulledAt": "2026-12-31T22:35:44.404Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-31T22:35:44.404Z",
+      "lastPulledAt": "2026-12-31T22:35:44.404Z"
     },
     "923": {
       "id": 923,
