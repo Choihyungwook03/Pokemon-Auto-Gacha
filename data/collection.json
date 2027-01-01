@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 461,
-  "updatedAt": "2027-01-01T03:12:23.983Z",
+  "totalPulls": 462,
+  "updatedAt": "2027-01-01T11:19:29.635Z",
   "lastPull": {
-    "id": 246,
-    "name": "larvitar",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/246.png",
+    "id": 260,
+    "name": "swampert",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/260.png",
     "types": [
-      "rock",
+      "water",
       "ground"
     ],
-    "totalStats": 300,
-    "grade": "N",
-    "pulledAt": "2027-01-01T03:12:23.983Z"
+    "totalStats": 535,
+    "grade": "SR",
+    "pulledAt": "2027-01-01T11:19:29.635Z"
   },
   "pulls": [
+    {
+      "id": 260,
+      "name": "swampert",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/260.png",
+      "types": [
+        "water",
+        "ground"
+      ],
+      "totalStats": 535,
+      "grade": "SR",
+      "pulledAt": "2027-01-01T11:19:29.635Z"
+    },
     {
       "id": 246,
       "name": "larvitar",
@@ -119,18 +131,6 @@
       "totalStats": 520,
       "grade": "SR",
       "pulledAt": "2026-12-30T00:34:00.896Z"
-    },
-    {
-      "id": 80,
-      "name": "slowbro",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png",
-      "types": [
-        "water",
-        "psychic"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-12-29T19:08:40.019Z"
     }
   ],
   "pokemon": {
@@ -1799,6 +1799,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-18T21:55:09.764Z",
       "lastPulledAt": "2026-09-18T21:55:09.764Z"
+    },
+    "260": {
+      "id": 260,
+      "name": "swampert",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/260.png",
+      "types": [
+        "water",
+        "ground"
+      ],
+      "totalStats": 535,
+      "grade": "SR",
+      "pulledAt": "2027-01-01T11:19:29.635Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-01T11:19:29.635Z",
+      "lastPulledAt": "2027-01-01T11:19:29.635Z"
     },
     "262": {
       "id": 262,
