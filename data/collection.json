@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 460,
-  "updatedAt": "2026-12-31T22:35:44.404Z",
+  "totalPulls": 461,
+  "updatedAt": "2027-01-01T03:12:23.983Z",
   "lastPull": {
-    "id": 918,
-    "name": "spidops",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/918.png",
+    "id": 246,
+    "name": "larvitar",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/246.png",
     "types": [
-      "bug"
+      "rock",
+      "ground"
     ],
-    "totalStats": 404,
-    "grade": "R",
-    "pulledAt": "2026-12-31T22:35:44.404Z"
+    "totalStats": 300,
+    "grade": "N",
+    "pulledAt": "2027-01-01T03:12:23.983Z"
   },
   "pulls": [
+    {
+      "id": 246,
+      "name": "larvitar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/246.png",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2027-01-01T03:12:23.983Z"
+    },
     {
       "id": 918,
       "name": "spidops",
@@ -118,17 +131,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-29T19:08:40.019Z"
-    },
-    {
-      "id": 766,
-      "name": "passimian",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/766.png",
-      "types": [
-        "fighting"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-12-29T11:39:26.265Z"
     }
   ],
   "pokemon": {
@@ -1667,10 +1669,10 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-09-26T23:33:42.554Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T23:33:42.554Z",
-      "lastPulledAt": "2026-09-26T23:33:42.554Z"
+      "lastPulledAt": "2027-01-01T03:12:23.983Z"
     },
     "247": {
       "id": 247,
