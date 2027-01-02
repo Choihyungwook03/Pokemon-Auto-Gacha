@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 463,
-  "updatedAt": "2027-01-01T18:55:58.072Z",
+  "totalPulls": 464,
+  "updatedAt": "2027-01-02T00:28:54.883Z",
   "lastPull": {
-    "id": 252,
-    "name": "treecko",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/252.png",
+    "id": 270,
+    "name": "lotad",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/270.png",
     "types": [
+      "water",
       "grass"
     ],
-    "totalStats": 310,
+    "totalStats": 220,
     "grade": "N",
-    "pulledAt": "2027-01-01T18:55:58.072Z"
+    "pulledAt": "2027-01-02T00:28:54.883Z"
   },
   "pulls": [
+    {
+      "id": 270,
+      "name": "lotad",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/270.png",
+      "types": [
+        "water",
+        "grass"
+      ],
+      "totalStats": 220,
+      "grade": "N",
+      "pulledAt": "2027-01-02T00:28:54.883Z"
+    },
     {
       "id": 252,
       "name": "treecko",
@@ -118,18 +131,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-30T15:16:28.698Z"
-    },
-    {
-      "id": 941,
-      "name": "kilowattrel",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/941.png",
-      "types": [
-        "electric",
-        "flying"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-12-30T07:12:30.044Z"
     }
   ],
   "pokemon": {
@@ -1860,6 +1861,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T05:49:59.893Z",
       "lastPulledAt": "2026-12-19T23:17:25.045Z"
+    },
+    "270": {
+      "id": 270,
+      "name": "lotad",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/270.png",
+      "types": [
+        "water",
+        "grass"
+      ],
+      "totalStats": 220,
+      "grade": "N",
+      "pulledAt": "2027-01-02T00:28:54.883Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-02T00:28:54.883Z",
+      "lastPulledAt": "2027-01-02T00:28:54.883Z"
     },
     "271": {
       "id": 271,
